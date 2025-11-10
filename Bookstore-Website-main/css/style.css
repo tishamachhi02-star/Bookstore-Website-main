@@ -1,0 +1,190 @@
+/* ==========================
+  General Styles
+========================== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* ==========================
+  Header & Navbar
+========================== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header nav a {
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #0d6efd;
+}
+
+/* ==========================
+  Hero Section
+========================== */
+section.bg-light {
+  background: linear-gradient(180deg, #f8f9fa, #fff);
+}
+
+section.bg-light h1 {
+  font-size: 2.5rem;
+  color: #212529;
+}
+
+section.bg-light p {
+  color: #6c757d;
+}
+
+/* ==========================
+  Cards (Books)
+========================== */
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  height: 280px;
+  object-fit: cover;
+}
+
+/* ==========================
+  Buttons
+========================== */
+.btn {
+  border-radius: 30px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.btn-success {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+/* ==========================
+  Footer
+========================== */
+footer {
+  background-color: #212529;
+  color: #fff;
+}
+
+footer a {
+  color: #0dcaf0;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* ==========================
+  Forms
+========================== */
+form .form-control {
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  padding: 10px 15px;
+  transition: border-color 0.3s ease;
+}
+
+form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.2);
+}
+
+/* ==========================
+  Contact & About Sections
+========================== */
+section.container p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* ==========================
+  Cart Table
+========================== */
+table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table input[type="number"] {
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* ==========================
+  Checkout Page
+========================== */
+form.bg-light {
+  background-color: #fdfdfd !important;
+  border-radius: 15px;
+}
+
+form h5 {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+/* ==========================
+  Responsive Design
+========================== */
+@media (max-width: 768px) {
+  header nav a {
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  section.bg-light h1 {
+    font-size: 1.8rem;
+  }
+
+  .card img {
+    height: 220px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}

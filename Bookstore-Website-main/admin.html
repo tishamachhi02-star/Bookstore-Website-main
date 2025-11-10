@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookStore | Admin Panel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-dark text-white py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h2 class="mb-0">📚 BookStore</h2>
+      <nav class="d-flex align-items-center">
+        <span id="current-user" class="text-white me-3"></span>
+        <button id="logout-btn" class="btn btn-sm btn-outline-light me-3">Logout</button>
+        <a href="./login.html" class="text-white me-3">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+   <main>
+    <!-- Admin Content -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Admin Panel</h2>
+    
+    <form class="mb-5 shadow p-4 rounded bg-light">
+      <h5 class="mb-3 text-center">Add a New Book</h5>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="Book Title" required>
+        </div>
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="Author Name" required>
+        </div>
+        <div class="col-md-4">
+          <button type="submit" class="btn btn-success w-100">Add Book</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- User Management (admin-only) -->
+    <form id="user-form" class="mb-4 shadow p-4 rounded bg-light">
+      <h5 class="mb-3 text-center">Create User / Manage Roles</h5>
+      <div class="row g-3 align-items-center">
+        <div class="col-md-4">
+          <input type="email" id="new-user-email" class="form-control" placeholder="User Email" required>
+        </div>
+        <div class="col-md-4">
+          <input type="password" id="new-user-password" class="form-control" placeholder="Password" required>
+        </div>
+        <div class="col-md-2 d-flex align-items-center">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="new-user-admin">
+            <label class="form-check-label" for="new-user-admin">Admin</label>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <button type="submit" class="btn btn-primary w-100">Create User</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="table-responsive shadow-sm">
+      <table class="table table-bordered text-center align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Book Title</th>
+            <th>Author</th>
+            <th>Available book</th>
+            <th>Price</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="book-list">
+          <tr>
+            <td>1</td>
+            <td>The Great Gatsby</td>
+            <td>F. Scott Fitzgerald</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>1984</td>
+            <td>George Orwell</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+   </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <p class="mb-1">© 2025 BookStore. Admin Panel</p>
+    <p class="small mb-0">Manage your bookstore content easily and efficiently.</p>
+  </footer>
+
+  <!-- JvaScript Section -->
+   <script src="./JavaScript/script.js"></script>
+</body>
+</html>

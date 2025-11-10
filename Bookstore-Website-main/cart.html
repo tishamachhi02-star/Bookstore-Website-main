@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookStore | Your Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-dark text-white py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h2 class="mb-0">📚 BookStore</h2>
+      <nav>
+      <a href="./checkout.html" class="text-white me-3">Checkout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- main -->
+   <main>
+    <!-- Cart Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Your Shopping Cart</h2>
+    <div class="table-responsive shadow-sm">
+      <table class="table table-bordered align-middle text-center">
+        <thead class="table-dark">
+          <tr>
+            <th>Book</th>
+            <th>Author</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>The Great Gatsby</td>
+            <td>F. Scott Fitzgerald</td>
+            <td>
+              <label for="qty-gatsby" class="visually-hidden">Quantity for The Great Gatsby</label>
+              <input type="number" id="qty-gatsby" min="1" value="1" 
+                class="form-control w-50 mx-auto" 
+                title="Quantity for The Great Gatsby"
+                aria-label="Quantity for The Great Gatsby">
+            </td>
+            <td>₹499</td>
+            <td><button class="btn btn-danger btn-sm">Remove</button></td>
+          </tr>
+          <tr>
+            <td>1984</td>
+            <td>George Orwell</td>
+            <td>
+              <label for="qty-1984" class="visually-hidden">Quantity for 1984</label>
+              <input type="number" id="qty-1984" min="1" value="2" 
+                class="form-control w-50 mx-auto"
+                title="Quantity for 1984"
+                aria-label="Quantity for 1984">
+            </td>
+            <td>₹299</td>
+            <td><button class="btn btn-danger btn-sm">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="text-end mt-3">
+      <h5>Total: ₹1,097</h5>
+      <a href="checkout.html" class="btn btn-success mt-2">Proceed to Checkout</a>
+    </div>
+  </section>
+   </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p class="mb-1">© 2025 BookStore | Happy Shopping!</p>
+    <p class="small mb-0">Need help? <a href="contact.html" class="text-info">Contact Us</a></p>
+  </footer>
+
+  <!-- Javascript -->
+   <script src="./JavaScript/script.js"></script>
+</body>
+</html>
